@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Noor Sakinah Aqiqah Template Preview">
+  <defs>
+    <linearGradient id="sandBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7EFE2"/>
+      <stop offset="100%" stop-color="#EDE0CC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#sandBg)"/>
+
+  <!-- Pointed heritage arch -->
+  <path d="M56 450 L56 196 Q56 106 200 58 Q344 106 344 196 L344 450 Z" fill="#FCF9F3" stroke="#C8A97E" stroke-width="1.2"/>
+  <path d="M68 438 L68 200 Q68 118 200 72 Q332 118 332 200 L332 438 Z" fill="none" stroke="#E4D3B8" stroke-width="0.9"/>
+
+  <!-- Subtle crescent & stars -->
+  <g fill="#A67C46">
+    <path d="M206 106 A18 18 0 1 0 218 134 A14 14 0 1 1 206 106 Z"/>
+    <circle cx="222" cy="112" r="2"/>
+    <circle cx="174" cy="118" r="1.5" opacity="0.65"/>
+    <circle cx="228" cy="126" r="1.4" opacity="0.55"/>
+  </g>
+
+  <text x="200" y="168" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.2" fill="#A67C46">TASYAKURAN AQIQAH</text>
+
+  <text x="200" y="218" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#2A2118">Syakira</text>
+  <text x="200" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="24" fill="#7D5E36">Aulia Putri</text>
+
+  <line x1="154" y1="276" x2="246" y2="276" stroke="#DFC9A8" stroke-width="1"/>
+  <polygon points="200,271 205,276 200,281 195,276" fill="#A67C46"/>
+
+  <text x="200" y="308" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" fill="#6B5A49">Putri Pertama dari</text>
+  <text x="200" y="330" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" fill="#2A2118">Bapak Farhan &amp; Ibu Nadia</text>
+
+  <rect x="104" y="356" width="192" height="54" rx="8" fill="#F6EFE3" stroke="#E4D3B8" stroke-width="1"/>
+  <text x="200" y="379" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="1.4" fill="#2A2118">AHAD, 25 OKTOBER 2026</text>
+  <text x="200" y="398" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" fill="#7D5E36">10.00 – 14.00 WIB · Bintaro Jaya</text>
+</svg>

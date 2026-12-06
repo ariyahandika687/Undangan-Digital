@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Hearth and Kin Gathering Template Preview">
+  <rect width="400" height="500" fill="#F4EDE2"/>
+  <rect x="28" y="28" width="344" height="444" rx="10" fill="#FFFDF9" stroke="#DDD1C0" stroke-width="1"/>
+
+  <!-- Warm terracotta accent header strip -->
+  <rect x="52" y="56" width="296" height="10" rx="5" fill="#B56E4B" opacity="0.85"/>
+
+  <text x="200" y="114" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.4" fill="#A05D3D">FAMILY &amp; ALUMNI GATHERING</text>
+
+  <text x="200" y="176" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#2A221C">Temu Kangen</text>
+  <text x="200" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="26" fill="#B56E4B">Keluarga Besar 2026</text>
+
+  <text x="200" y="252" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" fill="#6E6056">Silaturahmi, makan siang hangat &amp; foto bersama</text>
+
+  <!-- Info cards row -->
+  <rect x="58" y="286" width="134" height="74" rx="8" fill="#F8F2E9" stroke="#E5D9C8" stroke-width="1"/>
+  <text x="125" y="314" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="1.6" fill="#A05D3D">TANGGAL</text>
+  <text x="125" y="338" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#2A221C">20 Des 2026</text>
+
+  <rect x="208" y="286" width="134" height="74" rx="8" fill="#F8F2E9" stroke="#E5D9C8" stroke-width="1"/>
+  <text x="275" y="314" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="1.6" fill="#A05D3D">LOKASI</text>
+  <text x="275" y="338" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#2A221C">Villa Lembang</text>
+
+  <rect x="114" y="394" width="172" height="32" rx="16" fill="#2A221C"/>
+  <text x="200" y="414" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="1.8" fill="#FFFDF9">ISI KEHADIRAN KELUARGA</text>
+</svg>

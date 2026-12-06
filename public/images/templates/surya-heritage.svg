@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Surya Heritage Wedding Template Preview">
+  <defs>
+    <linearGradient id="suryaBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2A1F18"/>
+      <stop offset="100%" stop-color="#1D1510"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#suryaBg)"/>
+  <rect x="22" y="22" width="356" height="456" rx="4" fill="none" stroke="#C79F5B" stroke-width="1" opacity="0.55"/>
+  <rect x="32" y="32" width="336" height="436" rx="2" fill="none" stroke="#C79F5B" stroke-width="0.6" opacity="0.35"/>
+
+  <!-- Modern Gunungan silhouette motif -->
+  <g stroke="#D4AF6E" stroke-width="1.1" fill="none" opacity="0.88">
+    <path d="M200 66 Q226 106 244 136 L156 136 Q174 106 200 66 Z"/>
+    <path d="M200 78 Q216 108 228 130 L172 130 Q184 108 200 78 Z" opacity="0.55"/>
+    <line x1="200" y1="66" x2="200" y2="136" opacity="0.45"/>
+  </g>
+
+  <text x="200" y="172" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.5" fill="#D4AF6E">PAWIWAHAN · WEDDING</text>
+
+  <text x="200" y="232" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#FBF5EA">Bagas</text>
+  <text x="200" y="262" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" fill="#D4AF6E">&amp;</text>
+  <text x="200" y="298" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#FBF5EA">Sekar</text>
+
+  <line x1="138" y1="326" x2="262" y2="326" stroke="#C79F5B" stroke-width="0.9" opacity="0.6"/>
+  <polygon points="200,321 205,326 200,331 195,326" fill="#D4AF6E"/>
+
+  <text x="200" y="358" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" letter-spacing="2" fill="#E9DEC9">29 · NOVEMBER · 2026</text>
+  <text x="200" y="382" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#BFA888">Pendopo Agung, Yogyakarta</text>
+
+  <rect x="130" y="408" width="140" height="28" rx="14" fill="#D4AF6E"/>
+  <text x="200" y="426" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" letter-spacing="1.8" fill="#1D1510">BUKA UNDANGAN</text>
+</svg>

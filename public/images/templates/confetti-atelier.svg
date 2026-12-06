@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Confetti Atelier Birthday Template Preview">
+  <rect width="400" height="500" fill="#FDF8F0"/>
+
+  <!-- Tasteful geometric confetti dots & arcs -->
+  <g opacity="0.7">
+    <circle cx="62" cy="76" r="5" fill="#D99B66"/>
+    <circle cx="334" cy="92" r="6" fill="#C4B093"/>
+    <circle cx="84" cy="416" r="4" fill="#B57B52"/>
+    <circle cx="322" cy="402" r="5" fill="#D99B66"/>
+    <rect x="304" y="64" width="12" height="4" rx="2" transform="rotate(28 304 64)" fill="#8E6C4F"/>
+    <rect x="78" y="106" width="11" height="4" rx="2" transform="rotate(-22 78 106)" fill="#D99B66"/>
+  </g>
+
+  <rect x="38" y="42" width="324" height="416" rx="18" fill="#FFFFFF" stroke="#E9DDD0" stroke-width="1.2"/>
+
+  <!-- Soft arch header accent -->
+  <rect x="64" y="68" width="272" height="92" rx="12" fill="#F9EFE3"/>
+  <text x="200" y="106" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="3" fill="#9E6A42">CELEBRATING</text>
+  <text x="200" y="138" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#2A1F1A">Turning Seven</text>
+
+  <text x="200" y="218" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#2A1F1A">Kiana</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" fill="#B57B52">Afternoon Garden Tea Party</text>
+
+  <line x1="120" y1="278" x2="280" y2="278" stroke="#EFE4D8" stroke-width="1"/>
+
+  <text x="200" y="310" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" letter-spacing="1.4" fill="#2A1F1A">MINGGU, 8 NOVEMBER 2026</text>
+  <text x="200" y="332" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" fill="#736358">15.00 – 17.30 WIB · Kebun Cendana, Depok</text>
+
+  <rect x="118" y="374" width="164" height="32" rx="16" fill="#9E6A42"/>
+  <text x="200" y="394" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="1.8" fill="#FFFFFF">KONFIRMASI HADIR</text>
+</svg>

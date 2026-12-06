@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Qamar Khitan Template Preview">
+  <defs>
+    <linearGradient id="qamarBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFF3F4"/>
+      <stop offset="100%" stop-color="#E2E9EC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#qamarBg)"/>
+  <rect x="28" y="28" width="344" height="444" rx="14" fill="#FDFDFB" stroke="#C8D6DC" stroke-width="1"/>
+
+  <!-- Geometric top arch frame -->
+  <path d="M84 152 A116 96 0 0 1 316 152" fill="none" stroke="#4D6D7A" stroke-width="1" opacity="0.45"/>
+
+  <!-- Minimal star & lantern emblem -->
+  <g stroke="#4D6D7A" stroke-width="1.2" fill="none">
+    <line x1="200" y1="54" x2="200" y2="76"/>
+    <polygon points="200,76 214,94 200,112 186,94" fill="#E5EEF1"/>
+    <circle cx="200" cy="94" r="3" fill="#9A7744" stroke="none"/>
+  </g>
+
+  <text x="200" y="148" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.2" fill="#4D6D7A">WALIMATUL KHITAN</text>
+
+  <text x="200" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#1F2E35">Rayyan</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#9A7744">Malik Al-Farizi</text>
+
+  <line x1="146" y1="266" x2="254" y2="266" stroke="#C8D6DC" stroke-width="1"/>
+
+  <text x="200" y="298" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" fill="#5D7078">Putra dari Bapak Hendra &amp; Ibu Aisyah</text>
+
+  <rect x="82" y="328" width="236" height="66" rx="10" fill="#F2F6F7" stroke="#D5E0E5" stroke-width="1"/>
+  <text x="200" y="354" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" letter-spacing="1.5" fill="#1F2E35">SABTU, 14 NOVEMBER 2026</text>
+  <text x="200" y="376" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" fill="#4D6D7A">09.30 – 14.00 WIB · Masjid Raya Bekasi</text>
+
+  <rect x="136" y="414" width="128" height="28" rx="14" fill="#2B444E"/>
+  <text x="200" y="432" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="1.8" fill="#FDFDFB">DOA &amp; RSVP</text>
+</svg>

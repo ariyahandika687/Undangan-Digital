@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Atelier Ivory Wedding Template Preview">
+  <defs>
+    <linearGradient id="ivoryBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCF9F2"/>
+      <stop offset="100%" stop-color="#F2EAE0"/>
+    </linearGradient>
+    <linearGradient id="archFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#FAF4E8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#ivoryBg)"/>
+  <rect x="20" y="20" width="360" height="460" rx="8" fill="none" stroke="#DFD0B6" stroke-width="1"/>
+
+  <!-- Arch editorial card -->
+  <path d="M72 440 L72 175 A128 128 0 0 1 328 175 L328 440 Z" fill="url(#archFill)" stroke="#C9B28B" stroke-width="1.2"/>
+  <path d="M84 428 L84 178 A116 116 0 0 1 316 178 L316 428 Z" fill="none" stroke="#E7DCC8" stroke-width="0.9"/>
+
+  <!-- Delicate botanical ornament top -->
+  <g stroke="#9A7744" stroke-width="1" fill="none" opacity="0.85">
+    <path d="M200 84 C192 94, 185 104, 200 116 C215 104, 208 94, 200 84 Z"/>
+    <path d="M168 106 Q184 102 194 114"/>
+    <path d="M232 106 Q216 102 206 114"/>
+    <circle cx="200" cy="76" r="2" fill="#9A7744"/>
+  </g>
+
+  <text x="200" y="150" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.5" fill="#9A7744">THE WEDDING OF</text>
+
+  <!-- Couple title -->
+  <text x="200" y="216" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="400" fill="#1C1917">Raka</text>
+  <text x="200" y="248" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" fill="#9A7744">&amp;</text>
+  <text x="200" y="286" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="40" font-weight="400" fill="#1C1917">Nabila</text>
+
+  <!-- Hairline divider -->
+  <line x1="148" y1="312" x2="252" y2="312" stroke="#DFD0B6" stroke-width="1"/>
+
+  <!-- Date & venue -->
+  <text x="200" y="342" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" letter-spacing="2.2" fill="#44403C">18 · OKTOBER · 2026</text>
+  <text x="200" y="366" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#6C655E">The Glasshouse Pavilion, Jakarta</text>
+
+  <!-- Mock CTA pill inside invitation -->
+  <rect x="134" y="388" width="132" height="28" rx="14" fill="#1C1917"/>
+  <text x="200" y="406" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="1.8" fill="#FBFAF7">BUKA UNDANGAN</text>
+</svg>

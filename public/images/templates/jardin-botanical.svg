@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Jardin Botanical Wedding Template Preview">
+  <defs>
+    <linearGradient id="sageBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EEF2EA"/>
+      <stop offset="100%" stop-color="#E2E8DC"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#sageBg)"/>
+
+  <!-- Inner cream sheet -->
+  <rect x="34" y="34" width="332" height="432" rx="4" fill="#FCFBF8" stroke="#CBD5C4" stroke-width="1"/>
+
+  <!-- Botanical olive leaf corner art (top-left & bottom-right) -->
+  <g stroke="#5B745D" stroke-width="1.15" fill="none" opacity="0.8">
+    <path d="M52 146 C64 114, 92 84, 134 64"/>
+    <ellipse cx="76" cy="108" rx="12" ry="5" transform="rotate(-38 76 108)" fill="#DCE5D7"/>
+    <ellipse cx="96" cy="94" rx="11" ry="4.5" transform="rotate(-12 96 94)" fill="#DCE5D7"/>
+    <ellipse cx="106" cy="76" rx="11" ry="4.5" transform="rotate(-48 106 76)" fill="#DCE5D7"/>
+    <ellipse cx="64" cy="126" rx="10" ry="4" transform="rotate(-68 64 126)" fill="#DCE5D7"/>
+  </g>
+
+  <g stroke="#5B745D" stroke-width="1.15" fill="none" opacity="0.75">
+    <path d="M348 354 C336 386, 308 416, 266 436"/>
+    <ellipse cx="324" cy="392" rx="12" ry="5" transform="rotate(-38 324 392)" fill="#DCE5D7"/>
+    <ellipse cx="304" cy="406" rx="11" ry="4.5" transform="rotate(-12 304 406)" fill="#DCE5D7"/>
+    <ellipse cx="294" cy="424" rx="11" ry="4.5" transform="rotate(-48 294 424)" fill="#DCE5D7"/>
+  </g>
+
+  <!-- Minimal vertical monogram -->
+  <circle cx="200" cy="134" r="30" fill="#F2F5EF" stroke="#B7C6B3" stroke-width="1"/>
+  <text x="200" y="141" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="2" fill="#3D5240">A · K</text>
+
+  <text x="200" y="198" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.2" fill="#5B745D">INTIMATE CELEBRATION</text>
+
+  <text x="200" y="244" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="33" fill="#202A23">Ardian &amp; Kinanti</text>
+
+  <text x="200" y="276" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" fill="#5C665E">Sabtu, 7 November 2026</text>
+
+  <!-- Minimal schedule block -->
+  <rect x="86" y="304" width="228" height="62" rx="6" fill="#F4F7F1" stroke="#D5DFD0" stroke-width="1"/>
+  <text x="144" y="330" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="1.6" fill="#5B745D">PEMBERKATAN</text>
+  <text x="144" y="349" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#202A23">16.00 WIB</text>
+  <line x1="200" y1="316" x2="200" y2="354" stroke="#D5DFD0" stroke-width="1"/>
+  <text x="256" y="330" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="1.6" fill="#5B745D">RESEPSI</text>
+  <text x="256" y="349" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="13" fill="#202A23">18.00 WIB</text>
+
+  <text x="200" y="398" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="1.5" fill="#5C665E">TAMAN PENDOPO · KEMANG</text>
+</svg>

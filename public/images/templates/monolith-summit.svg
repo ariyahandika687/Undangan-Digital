@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Monolith Summit Corporate Event Template Preview">
+  <defs>
+    <linearGradient id="darkBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E1B18"/>
+      <stop offset="100%" stop-color="#13110F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#darkBg)"/>
+
+  <!-- Architectural grid lines -->
+  <g stroke="#C7A66B" stroke-width="0.7" opacity="0.24">
+    <line x1="40" y1="0" x2="40" y2="500"/>
+    <line x1="360" y1="0" x2="360" y2="500"/>
+    <line x1="0" y1="92" x2="400" y2="92"/>
+    <line x1="0" y1="408" x2="400" y2="408"/>
+  </g>
+
+  <!-- Outer fine gold frame -->
+  <rect x="26" y="26" width="348" height="448" rx="4" fill="none" stroke="#C7A66B" stroke-width="0.9" opacity="0.5"/>
+
+  <!-- Geometric emblem -->
+  <g transform="translate(64 52)" stroke="#C7A66B" stroke-width="1.2" fill="none">
+    <rect x="0" y="0" width="22" height="22"/>
+    <rect x="6" y="6" width="10" height="10" fill="#C7A66B" opacity="0.35"/>
+  </g>
+  <text x="336" y="67" text-anchor="end" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="2.5" fill="#C7A66B">VIP ACCESS · 2026</text>
+
+  <!-- Left-aligned editorial executive typography -->
+  <text x="64" y="156" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="3.2" fill="#C7A66B">ANNUAL EXECUTIVE GALA</text>
+
+  <text x="64" y="206" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#FAF7F0">Nusantara</text>
+  <text x="64" y="248" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="36" fill="#D4B782">Summit 2026</text>
+
+  <line x1="64" y1="274" x2="156" y2="274" stroke="#C7A66B" stroke-width="1.4"/>
+
+  <text x="64" y="306" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#C9C2B8">Forum Tahunan &amp; Malam Penghargaan</text>
+  <text x="64" y="324" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" fill="#9E968C">Mitra Strategis · SCBD Jakarta</text>
+
+  <!-- Meta bar -->
+  <text x="64" y="382" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" letter-spacing="2" fill="#FAF7F0">03 DESEMBER 2026 · 18.30 WIB</text>
+
+  <!-- Bottom CTA bar -->
+  <rect x="64" y="426" width="166" height="30" rx="4" fill="#C7A66B"/>
+  <text x="147" y="445" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9.5" font-weight="600" letter-spacing="1.6" fill="#181512">KONFIRMASI RSVP</text>
+</svg>

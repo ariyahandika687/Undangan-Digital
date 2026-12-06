@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Lumière Soirée Birthday Template Preview">
+  <defs>
+    <linearGradient id="soireeBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF5EE"/>
+      <stop offset="100%" stop-color="#F1E4D7"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#soireeBg)"/>
+
+  <!-- Editorial double border -->
+  <rect x="26" y="26" width="348" height="448" fill="none" stroke="#B07C56" stroke-width="1" opacity="0.55"/>
+  <rect x="36" y="36" width="328" height="428" fill="#FFFDF9" stroke="#E7D6C4" stroke-width="1"/>
+
+  <!-- Top sparkle line -->
+  <g stroke="#B07C56" stroke-width="1" fill="none">
+    <line x1="76" y1="84" x2="178" y2="84" opacity="0.45"/>
+    <line x1="222" y1="84" x2="324" y2="84" opacity="0.45"/>
+    <path d="M200 72 L203 81 L212 84 L203 87 L200 96 L197 87 L188 84 L197 81 Z" fill="#B07C56"/>
+  </g>
+
+  <text x="200" y="132" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.5" fill="#8C6245">YOU ARE INVITED TO</text>
+
+  <!-- Big editorial numeral backdrop -->
+  <text x="200" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" fill="#F3E5D5">25</text>
+  <text x="200" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" fill="#241B17">Clara’s</text>
+  <text x="200" y="246" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="30" fill="#B07C56">Birthday Soirée</text>
+
+  <text x="200" y="294" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" fill="#63534A">An evening of warm dinner &amp; celebration</text>
+
+  <!-- Minimal ticket-style footer inside card -->
+  <line x1="68" y1="330" x2="332" y2="330" stroke="#E7D6C4" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="128" y="362" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="2" fill="#8C6245">DATE</text>
+  <text x="128" y="382" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#241B17">13 Nov 2026</text>
+
+  <line x1="200" y1="348" x2="200" y2="390" stroke="#E7D6C4" stroke-width="1"/>
+
+  <text x="272" y="362" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="8.5" letter-spacing="2" fill="#8C6245">DRESS CODE</text>
+  <text x="272" y="382" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#241B17">Warm Neutral</text>
+
+  <rect x="116" y="410" width="168" height="28" rx="14" fill="#241B17"/>
+  <text x="200" y="428" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="2" fill="#FFFDF9">RSVP · SENOPATI</text>
+</svg>

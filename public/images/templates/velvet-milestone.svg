@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" width="400" height="500" role="img" aria-label="Velvet Milestone Anniversary Template Preview">
+  <defs>
+    <linearGradient id="velvetBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4A252C"/>
+      <stop offset="100%" stop-color="#2D151A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="500" fill="url(#velvetBg)"/>
+  <rect x="24" y="24" width="352" height="452" rx="8" fill="none" stroke="#E2C49A" stroke-width="1" opacity="0.55"/>
+
+  <!-- Inner ivory plaque -->
+  <rect x="48" y="54" width="304" height="392" rx="6" fill="#FAF6F0"/>
+  <rect x="58" y="64" width="284" height="372" rx="4" fill="none" stroke="#E4D6C4" stroke-width="0.9"/>
+
+  <!-- Twin interlocked rings emblem -->
+  <g stroke="#9A7744" stroke-width="1.2" fill="none">
+    <circle cx="192" cy="112" r="14"/>
+    <circle cx="208" cy="112" r="14"/>
+  </g>
+
+  <text x="200" y="156" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="3.2" fill="#7D3B46">25TH SILVER ANNIVERSARY</text>
+
+  <text x="200" y="210" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#2A191C">Budi &amp; Ratna</text>
+  <text x="200" y="240" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#9A7744">25 Tahun Perjalanan Cinta</text>
+
+  <line x1="142" y1="268" x2="258" y2="268" stroke="#E2D3C0" stroke-width="1"/>
+
+  <text x="200" y="300" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" fill="#634E52">Makan Malam Syukuran Keluarga</text>
+  <text x="200" y="324" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10.5" letter-spacing="1.4" fill="#2A191C">SABTU, 5 DESEMBER 2026 · 19.00 WIB</text>
+  <text x="200" y="346" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" fill="#7D3B46">Plataran Menteng, Jakarta</text>
+
+  <rect x="128" y="378" width="144" height="28" rx="14" fill="#4A252C"/>
+  <text x="200" y="396" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" letter-spacing="1.8" fill="#FAF6F0">LIHAT KENANGAN</text>
+</svg>
